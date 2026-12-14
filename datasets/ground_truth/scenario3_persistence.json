@@ -1,0 +1,77 @@
+{
+  "scenario": "scenario3_persistence",
+  "description": "systemd unit and cron persistence installed and executed.",
+  "expected_contradiction": false,
+  "events": [
+    {
+      "id": "auth_alice",
+      "type": "authentication",
+      "user": "alice",
+      "command_contains": null,
+      "true": true,
+      "offset": 1
+    },
+    {
+      "id": "priv_alice",
+      "type": "privilege_escalation",
+      "user": null,
+      "command_contains": null,
+      "true": true,
+      "offset": 11
+    },
+    {
+      "id": "install_systemctl",
+      "type": "service_install",
+      "user": null,
+      "command_contains": "systemctl enable",
+      "true": true,
+      "offset": 21
+    },
+    {
+      "id": "install_unit",
+      "type": "service_install",
+      "user": null,
+      "command_contains": null,
+      "true": true,
+      "offset": 20
+    },
+    {
+      "id": "service_start",
+      "type": "service_start",
+      "user": null,
+      "command_contains": null,
+      "true": true,
+      "offset": 31
+    },
+    {
+      "id": "cron_schedule",
+      "type": "cron_schedule",
+      "user": null,
+      "command_contains": "backup.sh",
+      "true": true,
+      "offset": 15
+    },
+    {
+      "id": "cron_exec",
+      "type": "cron_execution",
+      "user": null,
+      "command_contains": "backup.sh",
+      "true": true,
+      "offset": 41
+    }
+  ],
+  "orderings": [
+    {
+      "before": "auth_alice",
+      "after": "priv_alice"
+    },
+    {
+      "before": "install_systemctl",
+      "after": "service_start"
+    },
+    {
+      "before": "cron_schedule",
+      "after": "cron_exec"
+    }
+  ]
+}

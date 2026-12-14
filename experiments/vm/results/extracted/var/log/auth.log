@@ -1,0 +1,98 @@
+2026-12-14T08:13:10.386665+00:00 lfire-vm1 useradd[699]: new group: name=alice, GID=1000
+2026-12-14T08:13:10.386668+00:00 lfire-vm1 useradd[699]: new user: name=alice, UID=1000, GID=1000, home=/home/alice, shell=/bin/bash, from=none
+2026-12-14T08:13:10.386671+00:00 lfire-vm1 passwd[707]: password for 'alice' changed by 'root'
+2026-12-14T08:13:10.386676+00:00 lfire-vm1 useradd[714]: new group: name=bob, GID=1001
+2026-12-14T08:13:10.386679+00:00 lfire-vm1 useradd[714]: new user: name=bob, UID=1001, GID=1001, home=/home/bob, shell=/bin/bash, from=none
+2026-12-14T08:13:10.386681+00:00 lfire-vm1 passwd[722]: password for 'bob' changed by 'root'
+2026-12-14T08:13:10.395342+00:00 lfire-vm1 systemd-logind[755]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-14T08:13:10.395348+00:00 lfire-vm1 systemd-logind[755]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+2026-12-14T08:13:10.395352+00:00 lfire-vm1 systemd-logind[755]: New seat seat0.
+2026-12-14T08:13:10.337523+00:00 lfire-vm1 polkitd[746]: Loading rules from directory /etc/polkit-1/rules.d
+2026-12-14T08:13:10.337967+00:00 lfire-vm1 polkitd[746]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-12-14T08:13:10.353248+00:00 lfire-vm1 polkitd[746]: Finished loading, compiling and executing 6 rules
+2026-12-14T08:13:10.354578+00:00 lfire-vm1 polkitd[746]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-12-14T08:13:11.537061+00:00 lfire-vm1 sshd[964]: Server listening on 0.0.0.0 port 22.
+2026-12-14T08:13:11.537301+00:00 lfire-vm1 sshd[964]: Server listening on :: port 22.
+2026-12-14T08:13:11.665915+00:00 lfire-vm1 sshd[966]: pam_unix(sshd:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:13:11.702135+00:00 lfire-vm1 systemd-logind[755]: New session 1 of user alice.
+2026-12-14T08:13:11.734178+00:00 lfire-vm1 (systemd): pam_unix(systemd-user:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:13:13.109245+00:00 lfire-vm1 sshd[1078]: Received disconnect from 10.0.2.2 port 36624:11: disconnected by user
+2026-12-14T08:13:13.109351+00:00 lfire-vm1 sshd[1078]: Disconnected from user alice 10.0.2.2 port 36624
+2026-12-14T08:13:13.109502+00:00 lfire-vm1 sshd[966]: pam_unix(sshd:session): session closed for user alice
+2026-12-14T08:13:13.116284+00:00 lfire-vm1 systemd-logind[755]: Session 1 logged out. Waiting for processes to exit.
+2026-12-14T08:13:13.209027+00:00 lfire-vm1 sshd[1080]: Connection closed by authenticating user bob 10.0.2.2 port 42036 [preauth]
+2026-12-14T08:13:13.383107+00:00 lfire-vm1 sshd[1082]: pam_unix(sshd:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:13:13.393338+00:00 lfire-vm1 systemd-logind[755]: New session 3 of user alice.
+2026-12-14T08:13:13.693719+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/id
+2026-12-14T08:13:13.698246+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:13.707068+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:13.741173+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/tee /etc/systemd/system/lfire-backup.service
+2026-12-14T08:13:13.749943+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:13.757115+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:13.772211+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2026-12-14T08:13:13.773264+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:14.174917+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:14.186183+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl enable --now lfire-backup.service
+2026-12-14T08:13:14.188257+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:14.569095+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:14.572120+00:00 lfire-vm1 sshd[1288]: Connection closed by 10.0.2.2 port 53434 [preauth]
+2026-12-14T08:13:14.577689+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/tee /etc/cron.d/lfire-backup
+2026-12-14T08:13:14.578001+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:14.581799+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:14.589782+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/sbin/useradd -m mallory
+2026-12-14T08:13:14.590078+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:15.021495+00:00 lfire-vm1 systemd-logind[755]: Removed session 1.
+2026-12-14T08:13:15.087415+00:00 lfire-vm1 useradd[1298]: new group: name=mallory, GID=1002
+2026-12-14T08:13:15.087498+00:00 lfire-vm1 useradd[1298]: new user: name=mallory, UID=1002, GID=1002, home=/home/mallory, shell=/bin/sh, from=none
+2026-12-14T08:13:16.012134+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:16.020649+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /tmp/remote_auth_snapshot.log
+2026-12-14T08:13:16.021070+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:13:16.040833+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:13:16.042906+00:00 lfire-vm1 sshd[1135]: Received disconnect from 10.0.2.2 port 42052:11: disconnected by user
+2026-12-14T08:13:16.042968+00:00 lfire-vm1 sshd[1135]: Disconnected from user alice 10.0.2.2 port 42052
+2026-12-14T08:13:16.043927+00:00 lfire-vm1 sshd[1082]: pam_unix(sshd:session): session closed for user alice
+2026-12-14T08:13:16.046798+00:00 lfire-vm1 systemd-logind[755]: Session 3 logged out. Waiting for processes to exit.
+2026-12-14T08:13:16.047555+00:00 lfire-vm1 systemd-logind[755]: Removed session 3.
+2026-12-14T08:13:26.364271+00:00 lfire-vm1 (sd-pam): pam_unix(systemd-user:session): session closed for user alice
+2026-12-14T08:14:01.721957+00:00 lfire-vm1 CRON[2458]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-14T08:14:01.724141+00:00 lfire-vm1 CRON[2458]: pam_unix(cron:session): session closed for user root
+2026-12-14T08:14:26.075252+00:00 lfire-vm1 sshd[2461]: pam_unix(sshd:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:14:26.106289+00:00 lfire-vm1 systemd-logind[755]: New session 5 of user alice.
+2026-12-14T08:14:26.120560+00:00 lfire-vm1 (systemd): pam_unix(systemd-user:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:14:26.722578+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/cat /tmp/remote_auth_snapshot.log
+2026-12-14T08:14:26.723357+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:14:26.725771+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:14:26.727191+00:00 lfire-vm1 sshd[2532]: Received disconnect from 10.0.2.2 port 57406:11: disconnected by user
+2026-12-14T08:14:26.727279+00:00 lfire-vm1 sshd[2532]: Disconnected from user alice 10.0.2.2 port 57406
+2026-12-14T08:14:26.727636+00:00 lfire-vm1 sshd[2461]: pam_unix(sshd:session): session closed for user alice
+2026-12-14T08:14:26.731330+00:00 lfire-vm1 systemd-logind[755]: Session 5 logged out. Waiting for processes to exit.
+2026-12-14T08:14:26.732381+00:00 lfire-vm1 systemd-logind[755]: Removed session 5.
+2026-12-14T08:14:26.843972+00:00 lfire-vm1 sshd[2535]: pam_unix(sshd:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:14:26.847360+00:00 lfire-vm1 systemd-logind[755]: New session 7 of user alice.
+2026-12-14T08:14:26.924553+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:14:26.928035+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:14:26.934312+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/tee -a /var/log/auth.log
+2026-12-14T08:14:26.936778+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+Dec 14 08:14:26 victim sshd[4000]: Accepted password for mallory from 10.0.0.6 port 41000 ssh2
+2026-12-14T08:14:26.938840+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:14:26.944474+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl stop lfire-backup.service
+2026-12-14T08:14:26.944799+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:14:26.952331+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:14:26.970569+00:00 lfire-vm1 sshd[2582]: Received disconnect from 10.0.2.2 port 57408:11: disconnected by user
+2026-12-14T08:14:26.971003+00:00 lfire-vm1 sshd[2582]: Disconnected from user alice 10.0.2.2 port 57408
+2026-12-14T08:14:26.972715+00:00 lfire-vm1 sshd[2535]: pam_unix(sshd:session): session closed for user alice
+2026-12-14T08:14:26.977126+00:00 lfire-vm1 systemd-logind[755]: Session 7 logged out. Waiting for processes to exit.
+2026-12-14T08:14:26.978669+00:00 lfire-vm1 systemd-logind[755]: Removed session 7.
+2026-12-14T08:14:27.074241+00:00 lfire-vm1 sshd[2595]: Accepted publickey for alice from 10.0.2.2 port 57420 ssh2: ED25519 SHA256:81ed5bcbYp7NT+fHQ61Ly4hyk9nAa/6ISSA9utyQeHI
+2026-12-14T08:14:27.076407+00:00 lfire-vm1 sshd[2595]: pam_unix(sshd:session): session opened for user alice(uid=1000) by alice(uid=0)
+2026-12-14T08:14:27.081038+00:00 lfire-vm1 systemd-logind[755]: New session 8 of user alice.
+2026-12-14T08:14:27.154233+00:00 lfire-vm1 sudo:    alice : PWD=/home/alice ; USER=root ; COMMAND=/usr/sbin/poweroff
+2026-12-14T08:14:27.155511+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-12-14T08:14:27.159338+00:00 lfire-vm1 systemd-logind[755]: The system will power off now!
+2026-12-14T08:14:27.170693+00:00 lfire-vm1 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-14T08:14:27.173301+00:00 lfire-vm1 sshd[2642]: Received disconnect from 10.0.2.2 port 57420:11: disconnected by user
+2026-12-14T08:14:27.173747+00:00 lfire-vm1 sshd[2642]: Disconnected from user alice 10.0.2.2 port 57420
+2026-12-14T08:14:27.174963+00:00 lfire-vm1 sshd[2595]: pam_unix(sshd:session): session closed for user alice
+2026-12-14T08:14:27.179450+00:00 lfire-vm1 systemd-logind[755]: Session 8 logged out. Waiting for processes to exit.
+2026-12-14T08:14:27.180797+00:00 lfire-vm1 systemd-logind[755]: Removed session 8.
+2026-12-14T08:14:27.194336+00:00 lfire-vm1 systemd-logind[755]: System is powering down.

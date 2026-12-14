@@ -1,0 +1,307 @@
+type=DAEMON_START msg=audit(1797236023.578:3236): op=start ver=3.1.2 format=enriched kernel=6.8.0-147-generic auid=4294967295 pid=2032 uid=0 ses=4294967295 subj=unconfined  res=successAUID="unset" UID="root"
+type=CONFIG_CHANGE msg=audit(1797236023.598:124): op=set audit_backlog_limit=8192 old=64 auid=4294967295 ses=4294967295 subj=unconfined res=1AUID="unset"
+type=SYSCALL msg=audit(1797236023.598:124): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7ffdef2d2cd0 a2=3c a3=0 items=0 ppid=2035 pid=2046 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=sendto AUID="unset" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236023.598:124): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=CONFIG_CHANGE msg=audit(1797236023.599:125): op=set audit_failure=1 old=1 auid=4294967295 ses=4294967295 subj=unconfined res=1AUID="unset"
+type=SYSCALL msg=audit(1797236023.599:125): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7ffdef2d2cd0 a2=3c a3=0 items=0 ppid=2035 pid=2046 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=sendto AUID="unset" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236023.599:125): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=CONFIG_CHANGE msg=audit(1797236023.599:126): op=set audit_backlog_wait_time=60000 old=60000 auid=4294967295 ses=4294967295 subj=unconfined res=1AUID="unset"
+type=SYSCALL msg=audit(1797236023.599:126): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7ffdef2d2cd0 a2=3c a3=0 items=0 ppid=2035 pid=2046 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=sendto AUID="unset" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236023.599:126): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=SERVICE_START msg=audit(1797236023.601:127): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=auditd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236027.783:128): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=dmesg comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=BPF msg=audit(1797236028.032:129): prog-id=93 op=LOAD
+type=BPF msg=audit(1797236028.032:130): prog-id=81 op=UNLOAD
+type=BPF msg=audit(1797236028.034:131): prog-id=94 op=LOAD
+type=BPF msg=audit(1797236028.034:132): prog-id=82 op=UNLOAD
+type=BPF msg=audit(1797236028.034:133): prog-id=95 op=LOAD
+type=BPF msg=audit(1797236028.034:134): prog-id=96 op=LOAD
+type=BPF msg=audit(1797236028.034:135): prog-id=83 op=UNLOAD
+type=BPF msg=audit(1797236028.034:136): prog-id=84 op=UNLOAD
+type=BPF msg=audit(1797236028.034:137): prog-id=97 op=LOAD
+type=BPF msg=audit(1797236028.034:138): prog-id=85 op=UNLOAD
+type=BPF msg=audit(1797236028.036:139): prog-id=98 op=LOAD
+type=BPF msg=audit(1797236028.036:140): prog-id=86 op=UNLOAD
+type=BPF msg=audit(1797236028.038:141): prog-id=99 op=LOAD
+type=BPF msg=audit(1797236028.038:142): prog-id=100 op=LOAD
+type=BPF msg=audit(1797236028.038:143): prog-id=87 op=UNLOAD
+type=BPF msg=audit(1797236028.038:144): prog-id=88 op=UNLOAD
+type=BPF msg=audit(1797236028.039:145): prog-id=101 op=LOAD
+type=BPF msg=audit(1797236028.040:146): prog-id=89 op=UNLOAD
+type=BPF msg=audit(1797236028.041:147): prog-id=102 op=LOAD
+type=BPF msg=audit(1797236028.041:148): prog-id=90 op=UNLOAD
+type=BPF msg=audit(1797236028.041:149): prog-id=103 op=LOAD
+type=BPF msg=audit(1797236028.041:150): prog-id=104 op=LOAD
+type=BPF msg=audit(1797236028.041:151): prog-id=91 op=UNLOAD
+type=BPF msg=audit(1797236028.041:152): prog-id=92 op=UNLOAD
+type=BPF msg=audit(1797236028.293:153): prog-id=105 op=LOAD
+type=BPF msg=audit(1797236028.293:154): prog-id=93 op=UNLOAD
+type=BPF msg=audit(1797236028.294:155): prog-id=106 op=LOAD
+type=BPF msg=audit(1797236028.294:156): prog-id=94 op=UNLOAD
+type=BPF msg=audit(1797236028.294:157): prog-id=107 op=LOAD
+type=BPF msg=audit(1797236028.294:158): prog-id=108 op=LOAD
+type=BPF msg=audit(1797236028.294:159): prog-id=95 op=UNLOAD
+type=BPF msg=audit(1797236028.294:160): prog-id=96 op=UNLOAD
+type=BPF msg=audit(1797236028.294:161): prog-id=109 op=LOAD
+type=BPF msg=audit(1797236028.294:162): prog-id=97 op=UNLOAD
+type=BPF msg=audit(1797236028.296:163): prog-id=110 op=LOAD
+type=BPF msg=audit(1797236028.296:164): prog-id=98 op=UNLOAD
+type=BPF msg=audit(1797236028.298:165): prog-id=111 op=LOAD
+type=BPF msg=audit(1797236028.298:166): prog-id=112 op=LOAD
+type=BPF msg=audit(1797236028.298:167): prog-id=99 op=UNLOAD
+type=BPF msg=audit(1797236028.298:168): prog-id=100 op=UNLOAD
+type=BPF msg=audit(1797236028.298:169): prog-id=113 op=LOAD
+type=BPF msg=audit(1797236028.298:170): prog-id=101 op=UNLOAD
+type=BPF msg=audit(1797236028.300:171): prog-id=114 op=LOAD
+type=BPF msg=audit(1797236028.300:172): prog-id=102 op=UNLOAD
+type=BPF msg=audit(1797236028.300:173): prog-id=115 op=LOAD
+type=BPF msg=audit(1797236028.300:174): prog-id=116 op=LOAD
+type=BPF msg=audit(1797236028.300:175): prog-id=103 op=UNLOAD
+type=BPF msg=audit(1797236028.300:176): prog-id=104 op=UNLOAD
+type=BPF msg=audit(1797236028.548:177): prog-id=117 op=LOAD
+type=BPF msg=audit(1797236028.548:178): prog-id=105 op=UNLOAD
+type=BPF msg=audit(1797236028.550:179): prog-id=118 op=LOAD
+type=BPF msg=audit(1797236028.550:180): prog-id=106 op=UNLOAD
+type=BPF msg=audit(1797236028.550:181): prog-id=119 op=LOAD
+type=BPF msg=audit(1797236028.550:182): prog-id=120 op=LOAD
+type=BPF msg=audit(1797236028.550:183): prog-id=107 op=UNLOAD
+type=BPF msg=audit(1797236028.550:184): prog-id=108 op=UNLOAD
+type=BPF msg=audit(1797236028.550:185): prog-id=121 op=LOAD
+type=BPF msg=audit(1797236028.550:186): prog-id=109 op=UNLOAD
+type=BPF msg=audit(1797236028.552:187): prog-id=122 op=LOAD
+type=BPF msg=audit(1797236028.552:188): prog-id=110 op=UNLOAD
+type=BPF msg=audit(1797236028.554:189): prog-id=123 op=LOAD
+type=BPF msg=audit(1797236028.554:190): prog-id=124 op=LOAD
+type=BPF msg=audit(1797236028.554:191): prog-id=111 op=UNLOAD
+type=BPF msg=audit(1797236028.554:192): prog-id=112 op=UNLOAD
+type=BPF msg=audit(1797236028.555:193): prog-id=125 op=LOAD
+type=BPF msg=audit(1797236028.555:194): prog-id=113 op=UNLOAD
+type=BPF msg=audit(1797236028.556:195): prog-id=126 op=LOAD
+type=BPF msg=audit(1797236028.557:196): prog-id=114 op=UNLOAD
+type=BPF msg=audit(1797236028.557:197): prog-id=127 op=LOAD
+type=BPF msg=audit(1797236028.557:198): prog-id=128 op=LOAD
+type=BPF msg=audit(1797236028.557:199): prog-id=115 op=UNLOAD
+type=BPF msg=audit(1797236028.557:200): prog-id=116 op=UNLOAD
+type=BPF msg=audit(1797236028.817:201): prog-id=129 op=LOAD
+type=BPF msg=audit(1797236028.817:202): prog-id=117 op=UNLOAD
+type=BPF msg=audit(1797236028.818:203): prog-id=130 op=LOAD
+type=BPF msg=audit(1797236028.819:204): prog-id=118 op=UNLOAD
+type=BPF msg=audit(1797236028.819:205): prog-id=131 op=LOAD
+type=BPF msg=audit(1797236028.819:206): prog-id=132 op=LOAD
+type=BPF msg=audit(1797236028.819:207): prog-id=119 op=UNLOAD
+type=BPF msg=audit(1797236028.819:208): prog-id=120 op=UNLOAD
+type=BPF msg=audit(1797236028.821:209): prog-id=133 op=LOAD
+type=BPF msg=audit(1797236028.821:210): prog-id=121 op=UNLOAD
+type=BPF msg=audit(1797236028.823:211): prog-id=134 op=LOAD
+type=BPF msg=audit(1797236028.823:212): prog-id=122 op=UNLOAD
+type=BPF msg=audit(1797236028.825:213): prog-id=135 op=LOAD
+type=BPF msg=audit(1797236028.825:214): prog-id=136 op=LOAD
+type=BPF msg=audit(1797236028.825:215): prog-id=123 op=UNLOAD
+type=BPF msg=audit(1797236028.825:216): prog-id=124 op=UNLOAD
+type=BPF msg=audit(1797236028.825:217): prog-id=137 op=LOAD
+type=BPF msg=audit(1797236028.825:218): prog-id=125 op=UNLOAD
+type=BPF msg=audit(1797236028.827:219): prog-id=138 op=LOAD
+type=BPF msg=audit(1797236028.827:220): prog-id=126 op=UNLOAD
+type=BPF msg=audit(1797236028.827:221): prog-id=139 op=LOAD
+type=BPF msg=audit(1797236028.827:222): prog-id=140 op=LOAD
+type=BPF msg=audit(1797236028.827:223): prog-id=127 op=UNLOAD
+type=BPF msg=audit(1797236028.827:224): prog-id=128 op=UNLOAD
+type=BPF msg=audit(1797236029.075:225): prog-id=141 op=LOAD
+type=BPF msg=audit(1797236029.075:226): prog-id=129 op=UNLOAD
+type=BPF msg=audit(1797236029.076:227): prog-id=142 op=LOAD
+type=BPF msg=audit(1797236029.076:228): prog-id=130 op=UNLOAD
+type=BPF msg=audit(1797236029.076:229): prog-id=143 op=LOAD
+type=BPF msg=audit(1797236029.076:230): prog-id=144 op=LOAD
+type=BPF msg=audit(1797236029.076:231): prog-id=131 op=UNLOAD
+type=BPF msg=audit(1797236029.076:232): prog-id=132 op=UNLOAD
+type=BPF msg=audit(1797236029.077:233): prog-id=145 op=LOAD
+type=BPF msg=audit(1797236029.077:234): prog-id=133 op=UNLOAD
+type=BPF msg=audit(1797236029.078:235): prog-id=146 op=LOAD
+type=BPF msg=audit(1797236029.078:236): prog-id=134 op=UNLOAD
+type=BPF msg=audit(1797236029.080:237): prog-id=147 op=LOAD
+type=BPF msg=audit(1797236029.080:238): prog-id=148 op=LOAD
+type=BPF msg=audit(1797236029.080:239): prog-id=135 op=UNLOAD
+type=BPF msg=audit(1797236029.080:240): prog-id=136 op=UNLOAD
+type=BPF msg=audit(1797236029.080:241): prog-id=149 op=LOAD
+type=BPF msg=audit(1797236029.080:242): prog-id=137 op=UNLOAD
+type=BPF msg=audit(1797236029.082:243): prog-id=150 op=LOAD
+type=BPF msg=audit(1797236029.082:244): prog-id=138 op=UNLOAD
+type=BPF msg=audit(1797236029.082:245): prog-id=151 op=LOAD
+type=BPF msg=audit(1797236029.082:246): prog-id=152 op=LOAD
+type=BPF msg=audit(1797236029.082:247): prog-id=139 op=UNLOAD
+type=BPF msg=audit(1797236029.082:248): prog-id=140 op=UNLOAD
+type=BPF msg=audit(1797236029.340:249): prog-id=153 op=LOAD
+type=BPF msg=audit(1797236029.340:250): prog-id=141 op=UNLOAD
+type=BPF msg=audit(1797236029.341:251): prog-id=154 op=LOAD
+type=BPF msg=audit(1797236029.341:252): prog-id=142 op=UNLOAD
+type=BPF msg=audit(1797236029.341:253): prog-id=155 op=LOAD
+type=BPF msg=audit(1797236029.341:254): prog-id=156 op=LOAD
+type=BPF msg=audit(1797236029.341:255): prog-id=143 op=UNLOAD
+type=BPF msg=audit(1797236029.341:256): prog-id=144 op=UNLOAD
+type=BPF msg=audit(1797236029.342:257): prog-id=157 op=LOAD
+type=BPF msg=audit(1797236029.342:258): prog-id=145 op=UNLOAD
+type=BPF msg=audit(1797236029.343:259): prog-id=158 op=LOAD
+type=BPF msg=audit(1797236029.343:260): prog-id=146 op=UNLOAD
+type=BPF msg=audit(1797236029.345:261): prog-id=159 op=LOAD
+type=BPF msg=audit(1797236029.345:262): prog-id=160 op=LOAD
+type=BPF msg=audit(1797236029.345:263): prog-id=147 op=UNLOAD
+type=BPF msg=audit(1797236029.345:264): prog-id=148 op=UNLOAD
+type=BPF msg=audit(1797236029.345:265): prog-id=161 op=LOAD
+type=BPF msg=audit(1797236029.345:266): prog-id=149 op=UNLOAD
+type=BPF msg=audit(1797236029.347:267): prog-id=162 op=LOAD
+type=BPF msg=audit(1797236029.347:268): prog-id=150 op=UNLOAD
+type=BPF msg=audit(1797236029.347:269): prog-id=163 op=LOAD
+type=BPF msg=audit(1797236029.347:270): prog-id=164 op=LOAD
+type=BPF msg=audit(1797236029.347:271): prog-id=151 op=UNLOAD
+type=BPF msg=audit(1797236029.347:272): prog-id=152 op=UNLOAD
+type=BPF msg=audit(1797236029.578:273): prog-id=165 op=LOAD
+type=BPF msg=audit(1797236029.578:274): prog-id=153 op=UNLOAD
+type=BPF msg=audit(1797236029.580:275): prog-id=166 op=LOAD
+type=BPF msg=audit(1797236029.580:276): prog-id=154 op=UNLOAD
+type=BPF msg=audit(1797236029.580:277): prog-id=167 op=LOAD
+type=BPF msg=audit(1797236029.580:278): prog-id=168 op=LOAD
+type=BPF msg=audit(1797236029.580:279): prog-id=155 op=UNLOAD
+type=BPF msg=audit(1797236029.580:280): prog-id=156 op=UNLOAD
+type=BPF msg=audit(1797236029.580:281): prog-id=169 op=LOAD
+type=BPF msg=audit(1797236029.580:282): prog-id=157 op=UNLOAD
+type=BPF msg=audit(1797236029.582:283): prog-id=170 op=LOAD
+type=BPF msg=audit(1797236029.582:284): prog-id=158 op=UNLOAD
+type=BPF msg=audit(1797236029.583:285): prog-id=171 op=LOAD
+type=BPF msg=audit(1797236029.583:286): prog-id=172 op=LOAD
+type=BPF msg=audit(1797236029.583:287): prog-id=159 op=UNLOAD
+type=BPF msg=audit(1797236029.583:288): prog-id=160 op=UNLOAD
+type=BPF msg=audit(1797236029.584:289): prog-id=173 op=LOAD
+type=BPF msg=audit(1797236029.584:290): prog-id=161 op=UNLOAD
+type=BPF msg=audit(1797236029.587:291): prog-id=174 op=LOAD
+type=BPF msg=audit(1797236029.587:292): prog-id=162 op=UNLOAD
+type=BPF msg=audit(1797236029.587:293): prog-id=175 op=LOAD
+type=BPF msg=audit(1797236029.587:294): prog-id=176 op=LOAD
+type=BPF msg=audit(1797236029.587:295): prog-id=163 op=UNLOAD
+type=BPF msg=audit(1797236029.587:296): prog-id=164 op=UNLOAD
+type=SERVICE_STOP msg=audit(1797236029.651:297): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-journald comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=BPF msg=audit(1797236029.654:298): prog-id=177 op=LOAD
+type=BPF msg=audit(1797236029.654:299): prog-id=178 op=LOAD
+type=BPF msg=audit(1797236029.654:300): prog-id=179 op=LOAD
+type=BPF msg=audit(1797236029.656:301): prog-id=176 op=UNLOAD
+type=BPF msg=audit(1797236029.656:302): prog-id=175 op=UNLOAD
+type=BPF msg=audit(1797236029.656:303): prog-id=174 op=UNLOAD
+type=SERVICE_START msg=audit(1797236029.678:304): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-journald comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_START msg=audit(1797236029.891:305): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=cloud-final comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=USER_ACCT msg=audit(1797236041.719:306): pid=2458 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="root" exe="/usr/sbin/cron" hostname=? addr=? terminal=cron res=success'UID="root" AUID="unset"
+type=CRED_ACQ msg=audit(1797236041.720:307): pid=2458 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/sbin/cron" hostname=? addr=? terminal=cron res=success'UID="root" AUID="unset"
+type=LOGIN msg=audit(1797236041.720:308): pid=2458 uid=0 subj=unconfined old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=4 res=1UID="root" OLD-AUID="unset" AUID="root"
+type=SYSCALL msg=audit(1797236041.720:308): arch=c000003e syscall=1 success=yes exit=1 a0=7 a1=7fff1afb3c20 a2=1 a3=0 items=0 ppid=739 pid=2458 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4 comm="cron" exe="/usr/sbin/cron" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=write AUID="root" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236041.720:308): proctitle=2F7573722F7362696E2F43524F4E002D66002D50
+type=USER_START msg=audit(1797236041.720:309): pid=2458 uid=0 auid=0 ses=4 subj=unconfined msg='op=PAM:session_open grantors=pam_loginuid,pam_env,pam_env,pam_permit,pam_umask,pam_unix,pam_limits acct="root" exe="/usr/sbin/cron" hostname=? addr=? terminal=cron res=success'UID="root" AUID="root"
+type=CRED_REFR msg=audit(1797236041.721:310): pid=2459 uid=0 auid=0 ses=4 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/sbin/cron" hostname=? addr=? terminal=cron res=success'UID="root" AUID="root"
+type=CRED_DISP msg=audit(1797236041.723:311): pid=2458 uid=0 auid=0 ses=4 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/sbin/cron" hostname=? addr=? terminal=cron res=success'UID="root" AUID="root"
+type=USER_END msg=audit(1797236041.723:312): pid=2458 uid=0 auid=0 ses=4 subj=unconfined msg='op=PAM:session_close grantors=pam_loginuid,pam_env,pam_env,pam_permit,pam_umask,pam_unix,pam_limits acct="root" exe="/usr/sbin/cron" hostname=? addr=? terminal=cron res=success'UID="root" AUID="root"
+type=USER_ACCT msg=audit(1797236066.071:313): pid=2461 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="unset"
+type=CRED_ACQ msg=audit(1797236066.073:314): pid=2461 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="unset"
+type=LOGIN msg=audit(1797236066.073:315): pid=2461 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=5 res=1UID="root" OLD-AUID="unset" AUID="alice"
+type=SYSCALL msg=audit(1797236066.073:315): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff0fcb0af0 a2=4 a3=0 items=0 ppid=964 pid=2461 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=5 comm="sshd" exe="/usr/sbin/sshd" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=write AUID="alice" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236066.073:315): proctitle=737368643A20616C696365205B707269765D
+type=SERVICE_START msg=audit(1797236066.108:316): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=USER_ACCT msg=audit(1797236066.117:317): pid=2466 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=CRED_ACQ msg=audit(1797236066.118:318): pid=2466 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=LOGIN msg=audit(1797236066.119:319): pid=2466 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=6 res=1UID="root" OLD-AUID="unset" AUID="alice"
+type=SYSCALL msg=audit(1797236066.119:319): arch=c000003e syscall=1 success=yes exit=4 a0=7 a1=7ffdf74323b0 a2=4 a3=0 items=0 ppid=1 pid=2466 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=6 comm="(systemd)" exe="/usr/lib/systemd/systemd-executor" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=write AUID="alice" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236066.119:319): proctitle="(systemd)"
+type=USER_START msg=audit(1797236066.120:320): pid=2466 uid=0 auid=1000 ses=6 subj=unconfined msg='op=PAM:session_open grantors=pam_selinux,pam_selinux,pam_loginuid,pam_limits,pam_permit,pam_umask,pam_unix,pam_keyinit,pam_systemd acct="alice" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'UID="root" AUID="alice"
+type=SERVICE_START msg=audit(1797236066.275:321): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=user@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=USER_START msg=audit(1797236066.706:322): pid=2461 uid=0 auid=1000 ses=5 subj=unconfined msg='op=PAM:session_open grantors=pam_selinux,pam_loginuid,pam_keyinit,pam_permit,pam_umask,pam_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinux acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=CRED_ACQ msg=audit(1797236066.708:323): pid=2532 uid=0 auid=1000 ses=5 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=USER_ACCT msg=audit(1797236066.719:324): pid=2533 uid=1000 auid=1000 ses=5 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_CMD msg=audit(1797236066.720:325): pid=2533 uid=1000 auid=1000 ses=5 subj=unconfined msg='cwd="/home/alice" cmd=636174202F746D702F72656D6F74655F617574685F736E617073686F742E6C6F67 exe="/usr/bin/sudo" terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_REFR msg=audit(1797236066.720:326): pid=2533 uid=1000 auid=1000 ses=5 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_START msg=audit(1797236066.722:327): pid=2533 uid=1000 auid=1000 ses=5 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236066.724:328): pid=2533 uid=1000 auid=1000 ses=5 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_DISP msg=audit(1797236066.724:329): pid=2533 uid=1000 auid=1000 ses=5 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236066.727:330): pid=2461 uid=0 auid=1000 ses=5 subj=unconfined msg='op=PAM:session_close grantors=pam_selinux,pam_loginuid,pam_keyinit,pam_permit,pam_umask,pam_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinux acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=CRED_DISP msg=audit(1797236066.727:331): pid=2461 uid=0 auid=1000 ses=5 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=USER_ACCT msg=audit(1797236066.840:332): pid=2535 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="unset"
+type=CRED_ACQ msg=audit(1797236066.842:333): pid=2535 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="unset"
+type=LOGIN msg=audit(1797236066.842:334): pid=2535 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=7 res=1UID="root" OLD-AUID="unset" AUID="alice"
+type=SYSCALL msg=audit(1797236066.842:334): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffedb27f160 a2=4 a3=0 items=0 ppid=964 pid=2535 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=7 comm="sshd" exe="/usr/sbin/sshd" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=write AUID="alice" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236066.842:334): proctitle=737368643A20616C696365205B707269765D
+type=USER_START msg=audit(1797236066.909:335): pid=2535 uid=0 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_open grantors=pam_selinux,pam_loginuid,pam_keyinit,pam_permit,pam_umask,pam_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinux acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=CRED_ACQ msg=audit(1797236066.911:336): pid=2582 uid=0 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=USER_ACCT msg=audit(1797236066.921:337): pid=2584 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_CMD msg=audit(1797236066.922:338): pid=2584 uid=1000 auid=1000 ses=7 subj=unconfined msg='cwd="/home/alice" cmd=7368202D632067726570202D7620224163636570746564207075626C69636B657920666F7220616C69636522202F7661722F6C6F672F617574682E6C6F67203E202F746D702F617574682E746D7020262620636174202F746D702F617574682E746D70203E202F7661722F6C6F672F617574682E6C6F67 exe="/usr/bin/sudo" terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_REFR msg=audit(1797236066.922:339): pid=2584 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_START msg=audit(1797236066.922:340): pid=2584 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236066.927:341): pid=2584 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_DISP msg=audit(1797236066.927:342): pid=2584 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_ACCT msg=audit(1797236066.932:343): pid=2589 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_CMD msg=audit(1797236066.933:344): pid=2589 uid=1000 auid=1000 ses=7 subj=unconfined msg='cwd="/home/alice" cmd=746565202D61202F7661722F6C6F672F617574682E6C6F67 exe="/usr/bin/sudo" terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_REFR msg=audit(1797236066.933:345): pid=2589 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_START msg=audit(1797236066.934:346): pid=2589 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236066.937:347): pid=2589 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_DISP msg=audit(1797236066.937:348): pid=2589 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_ACCT msg=audit(1797236066.943:349): pid=2592 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_CMD msg=audit(1797236066.943:350): pid=2592 uid=1000 auid=1000 ses=7 subj=unconfined msg='cwd="/home/alice" cmd=73797374656D63746C2073746F70206C666972652D6261636B75702E73657276696365 exe="/usr/bin/sudo" terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_REFR msg=audit(1797236066.943:351): pid=2592 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_START msg=audit(1797236066.943:352): pid=2592 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236066.950:353): pid=2592 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_DISP msg=audit(1797236066.950:354): pid=2592 uid=1000 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236066.973:355): pid=2535 uid=0 auid=1000 ses=7 subj=unconfined msg='op=PAM:session_close grantors=pam_selinux,pam_loginuid,pam_keyinit,pam_permit,pam_umask,pam_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinux acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=CRED_DISP msg=audit(1797236066.973:356): pid=2535 uid=0 auid=1000 ses=7 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=USER_ACCT msg=audit(1797236067.072:357): pid=2595 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="unset"
+type=CRED_ACQ msg=audit(1797236067.075:358): pid=2595 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="unset"
+type=LOGIN msg=audit(1797236067.075:359): pid=2595 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=8 res=1UID="root" OLD-AUID="unset" AUID="alice"
+type=SYSCALL msg=audit(1797236067.075:359): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffde242a4c0 a2=4 a3=0 items=0 ppid=964 pid=2595 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=8 comm="sshd" exe="/usr/sbin/sshd" subj=unconfined key=(null)ARCH=x86_64 SYSCALL=write AUID="alice" UID="root" GID="root" EUID="root" SUID="root" FSUID="root" EGID="root" SGID="root" FSGID="root"
+type=PROCTITLE msg=audit(1797236067.075:359): proctitle=737368643A20616C696365205B707269765D
+type=USER_START msg=audit(1797236067.141:360): pid=2595 uid=0 auid=1000 ses=8 subj=unconfined msg='op=PAM:session_open grantors=pam_selinux,pam_loginuid,pam_keyinit,pam_permit,pam_umask,pam_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinux acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=CRED_ACQ msg=audit(1797236067.142:361): pid=2642 uid=0 auid=1000 ses=8 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=USER_ACCT msg=audit(1797236067.152:362): pid=2643 uid=1000 auid=1000 ses=8 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="alice" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_CMD msg=audit(1797236067.153:363): pid=2643 uid=1000 auid=1000 ses=8 subj=unconfined msg='cwd="/home/alice" cmd="poweroff" exe="/usr/bin/sudo" terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_REFR msg=audit(1797236067.153:364): pid=2643 uid=1000 auid=1000 ses=8 subj=unconfined msg='op=PAM:setcred grantors=pam_permit,pam_cap acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_START msg=audit(1797236067.153:365): pid=2643 uid=1000 auid=1000 ses=8 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236067.170:366): pid=2643 uid=1000 auid=1000 ses=8 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_env,pam_env,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=CRED_DISP msg=audit(1797236067.170:367): pid=2643 uid=1000 auid=1000 ses=8 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'UID="alice" AUID="alice"
+type=USER_END msg=audit(1797236067.174:368): pid=2595 uid=0 auid=1000 ses=8 subj=unconfined msg='op=PAM:session_close grantors=pam_selinux,pam_loginuid,pam_keyinit,pam_permit,pam_umask,pam_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinux acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=CRED_DISP msg=audit(1797236067.175:369): pid=2595 uid=0 auid=1000 ses=8 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="alice" exe="/usr/sbin/sshd" hostname=10.0.2.2 addr=10.0.2.2 terminal=ssh res=success'UID="root" AUID="alice"
+type=SERVICE_STOP msg=audit(1797236067.208:370): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=unattended-upgrades comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.290:371): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=cloud-final comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.307:372): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=cloud-config comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.322:373): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=plymouth-quit comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.333:374): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=snapd.seeded comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.341:375): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=sysstat comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.347:376): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-machine-id-commit comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.377:377): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=cron comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.384:378): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-logind comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.394:379): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=ModemManager comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.403:380): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=serial-getty@ttyS0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.411:381): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=getty@tty1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.440:382): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=udisks2 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.442:383): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=ssh comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.445:384): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=packagekit comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.448:385): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=rsyslog comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.454:386): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=blk-availability comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.464:387): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-random-seed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.473:388): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=user@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=BPF msg=audit(1797236067.497:389): prog-id=166 op=UNLOAD
+type=SERVICE_STOP msg=audit(1797236067.519:390): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=plymouth-quit-wait comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.559:391): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=polkit comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=BPF msg=audit(1797236067.560:392): prog-id=165 op=UNLOAD
+type=SERVICE_STOP msg=audit(1797236067.574:393): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-user-sessions comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.578:394): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.663:395): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=apport comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.736:396): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=cloud-init comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.748:397): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-networkd-wait-online comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.765:398): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-update-done comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.767:399): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=ldconfig comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.772:400): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-journal-catalog-update comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SYSTEM_SHUTDOWN msg=audit(1797236067.783:401): pid=2850 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg=' comm="systemd-update-utmp" exe="/usr/lib/systemd/systemd-update-utmp" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.786:402): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-resolved comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.794:403): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-timesyncd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.799:404): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-networkd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.805:405): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-binfmt comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=BPF msg=audit(1797236067.806:406): prog-id=169 op=UNLOAD
+type=BPF msg=audit(1797236067.806:407): prog-id=170 op=UNLOAD
+type=BPF msg=audit(1797236067.808:408): prog-id=173 op=UNLOAD
+type=SERVICE_STOP msg=audit(1797236067.823:409): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=cloud-init-local comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.826:410): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-sysctl comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.829:411): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-modules-load comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=SERVICE_STOP msg=audit(1797236067.833:412): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd-update-utmp comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'UID="root" AUID="unset"
+type=DAEMON_END msg=audit(1797236067.844:3237): op=terminate auid=0 uid=0 ses=4294967295 pid=1 subj=unconfined res=successAUID="root" UID="root"

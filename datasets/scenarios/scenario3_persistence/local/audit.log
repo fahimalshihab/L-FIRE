@@ -1,0 +1,3 @@
+type=USER_AUTH msg=audit(1797238801.100:1000): pid=1000 uid=0 auid=1000 msg='op=PAM:authentication acct="alice" exe="/usr/sbin/sshd" res=success'
+type=EXECVE msg=audit(1797238811.200:1001): argc=2 a0="sudo" a1="id"
+type=EXECVE msg=audit(1797238821.300:1002): argc=3 a0="systemctl" a1="enable" a2="backup.service" key="persistence"

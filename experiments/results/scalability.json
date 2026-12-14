@@ -1,0 +1,114 @@
+[
+  {
+    "events": 10,
+    "all_pairs": true,
+    "all_pairs_propositions": 45,
+    "evaluated_propositions": 55,
+    "build_s": 0.049941,
+    "classify_s": 0.5467,
+    "total_s": 0.596641,
+    "peak_python_alloc_kb": 171.1,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 55
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  },
+  {
+    "events": 25,
+    "all_pairs": true,
+    "all_pairs_propositions": 300,
+    "evaluated_propositions": 325,
+    "build_s": 0.105072,
+    "classify_s": 3.387101,
+    "total_s": 3.492173,
+    "peak_python_alloc_kb": 809.42,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 325
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  },
+  {
+    "events": 50,
+    "all_pairs": true,
+    "all_pairs_propositions": 1225,
+    "evaluated_propositions": 1275,
+    "build_s": 0.196112,
+    "classify_s": 13.919909,
+    "total_s": 14.116021,
+    "peak_python_alloc_kb": 3057.46,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 1275
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  },
+  {
+    "events": 100,
+    "all_pairs": false,
+    "all_pairs_propositions": 4950,
+    "evaluated_propositions": 100,
+    "build_s": 0.383599,
+    "classify_s": 0.523848,
+    "total_s": 0.907447,
+    "peak_python_alloc_kb": 391.09,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 100
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  },
+  {
+    "events": 250,
+    "all_pairs": false,
+    "all_pairs_propositions": 31125,
+    "evaluated_propositions": 250,
+    "build_s": 0.9787,
+    "classify_s": 1.441146,
+    "total_s": 2.419846,
+    "peak_python_alloc_kb": 933.57,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 250
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  },
+  {
+    "events": 500,
+    "all_pairs": false,
+    "all_pairs_propositions": 124750,
+    "evaluated_propositions": 500,
+    "build_s": 1.973445,
+    "classify_s": 3.420353,
+    "total_s": 5.393798,
+    "peak_python_alloc_kb": 1857.45,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 500
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  },
+  {
+    "events": 1000,
+    "all_pairs": false,
+    "all_pairs_propositions": 499500,
+    "evaluated_propositions": 1000,
+    "build_s": 3.988667,
+    "classify_s": 9.109652,
+    "total_s": 13.098319,
+    "peak_python_alloc_kb": 3708.74,
+    "base_consistent": true,
+    "classification_counts": {
+      "ENTAILED": 1000
+    },
+    "unresolved": 0,
+    "timeout_ms_per_query": 2000
+  }
+]

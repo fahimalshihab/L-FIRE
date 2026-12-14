@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large VM artifacts: keep scripts/results, not disk images.
+experiments/vm/cache/
+experiments/vm/work/
+*.img
+*.qcow2
+*.raw
+*.plaso
+
+# LaTeX build artifacts (main.pdf is kept out too; rebuild from source).
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/main.pdf
+
+# Manuscript sources are kept local, not published in the artifact repo.
+paper/
+archive/

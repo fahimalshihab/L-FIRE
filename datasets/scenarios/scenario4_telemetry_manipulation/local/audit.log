@@ -1,0 +1,1 @@
+type=EXECVE msg=audit(1797238811.200:1001): argc=2 a0="sudo" a1="id"

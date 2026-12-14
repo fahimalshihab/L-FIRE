@@ -1,0 +1,114 @@
+{
+  "case_id": "vm1_mixed",
+  "assume_year": 2026,
+  "profile": "A2",
+  "files": [
+    {
+      "path": "var/log/remote/auth.log",
+      "parser": "authlog",
+      "artifact_path": "/var/log/remote/auth.log",
+      "integrity_anchor": "external_remote",
+      "evidence_source": "controller:remote/auth.log",
+      "authenticity_group": "controller-remote-auth",
+      "security": {
+        "owner": "root",
+        "group": "adm",
+        "mode": 416,
+        "logging_service": "rsyslog",
+        "remote_forwarding": true,
+        "independent_anchor": true
+      }
+    },
+    {
+      "path": "var/log/auth.log",
+      "parser": "authlog",
+      "artifact_path": "/var/log/auth.log",
+      "integrity_anchor": "local_unanchored",
+      "authenticity_group": "vm1:/var/log/auth.log",
+      "security": {
+        "owner": "root",
+        "group": "adm",
+        "mode": 416,
+        "logging_service": "rsyslog"
+      }
+    },
+    {
+      "path": "var/log/audit/audit.log",
+      "parser": "auditd",
+      "artifact_path": "/var/log/audit/audit.log",
+      "integrity_anchor": "local_unanchored",
+      "authenticity_group": "vm1:/var/log/audit/audit.log",
+      "security": {
+        "owner": "root",
+        "group": "root",
+        "mode": 416,
+        "logging_service": "auditd",
+        "audit_enabled": true
+      }
+    },
+    {
+      "path": "var/log/syslog",
+      "parser": "cron-syslog",
+      "artifact_path": "/var/log/syslog",
+      "integrity_anchor": "local_unanchored",
+      "authenticity_group": "vm1:/var/log/syslog",
+      "security": {
+        "owner": "root",
+        "group": "adm",
+        "mode": 416,
+        "logging_service": "rsyslog"
+      }
+    },
+    {
+      "path": "etc/cron.d/lfire-backup",
+      "parser": "crontab",
+      "artifact_path": "/etc/cron.d/lfire-backup",
+      "integrity_anchor": "local_unanchored",
+      "security": {
+        "owner": "root",
+        "mode": 420
+      }
+    },
+    {
+      "path": "etc/systemd/system/lfire-backup.service",
+      "parser": "systemd-unit",
+      "artifact_path": "/etc/systemd/system/lfire-backup.service",
+      "integrity_anchor": "local_unanchored",
+      "security": {
+        "owner": "root",
+        "mode": 420
+      }
+    },
+    {
+      "path": "etc/passwd",
+      "parser": "passwd",
+      "artifact_path": "/etc/passwd",
+      "integrity_anchor": "local_unanchored",
+      "security": {
+        "owner": "root",
+        "mode": 420
+      }
+    },
+    {
+      "path": "etc/shadow",
+      "parser": "shadow",
+      "artifact_path": "/etc/shadow",
+      "integrity_anchor": "local_unanchored",
+      "security": {
+        "owner": "root",
+        "group": "shadow",
+        "mode": 416
+      }
+    },
+    {
+      "path": "etc/sudoers",
+      "parser": "sudoers",
+      "artifact_path": "/etc/sudoers",
+      "integrity_anchor": "local_unanchored",
+      "security": {
+        "owner": "root",
+        "mode": 288
+      }
+    }
+  ]
+}

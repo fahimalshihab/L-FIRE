@@ -1,0 +1,29 @@
+{
+  "scenario": "scenario2_privilege_transition",
+  "description": "alice authenticates, then escalates to root via sudo.",
+  "expected_contradiction": false,
+  "events": [
+    {
+      "id": "auth_alice",
+      "type": "authentication",
+      "user": "alice",
+      "command_contains": null,
+      "true": true,
+      "offset": 1
+    },
+    {
+      "id": "priv_alice",
+      "type": "privilege_escalation",
+      "user": null,
+      "command_contains": null,
+      "true": true,
+      "offset": 11
+    }
+  ],
+  "orderings": [
+    {
+      "before": "auth_alice",
+      "after": "priv_alice"
+    }
+  ]
+}

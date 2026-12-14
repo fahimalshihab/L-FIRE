@@ -1,0 +1,1 @@
+type=USER_AUTH msg=audit(1797238801.100:1000): pid=1000 uid=0 auid=1000 msg='op=PAM:authentication acct="alice" exe="/usr/sbin/sshd" res=success'

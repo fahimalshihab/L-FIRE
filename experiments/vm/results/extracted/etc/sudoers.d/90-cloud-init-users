@@ -1,0 +1,4 @@
+# Created by cloud-init v. 26.1-0ubuntu1~24.04.1 on Mon, 14 Dec 2026 08:13:08 +0000
+
+# User rules for alice
+alice ALL=(ALL) NOPASSWD:ALL

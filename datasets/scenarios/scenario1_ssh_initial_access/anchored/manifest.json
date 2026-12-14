@@ -1,0 +1,21 @@
+{
+  "case_id": "scenario1_ssh_initial_access-anchored",
+  "assume_year": 2026,
+  "profile": "A2",
+  "files": [
+    {
+      "path": "auth.log",
+      "parser": "authlog",
+      "artifact_path": "/var/log/auth.log",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "audit.log",
+      "parser": "auditd",
+      "artifact_path": "/var/log/audit/audit.log",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    }
+  ]
+}

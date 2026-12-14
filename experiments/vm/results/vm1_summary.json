@@ -1,0 +1,98 @@
+{
+  "image_sha256": "7dbc2d3579d7e85c4c117192edb37eaf5fc286fe91f54e0f669aa9638e4db80c",
+  "raw_image": "/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/work/vm1/disk.raw",
+  "qcow2": "/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/work/vm1/disk.qcow2",
+  "observations": 1869,
+  "events": 142,
+  "constraints": 11,
+  "base_consistent": true,
+  "propositions": 10153,
+  "specs": [
+    {
+      "id": "failed_bob",
+      "true": true,
+      "events": [],
+      "classes": []
+    },
+    {
+      "id": "auth_alice",
+      "true": true,
+      "events": [
+        "ev-095-authentication",
+        "ev-103-authentication",
+        "ev-128-authentication"
+      ],
+      "classes": [
+        "ENTAILED",
+        "ENTAILED",
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "id": "priv_alice",
+      "true": true,
+      "events": [
+        "ev-105-privilege_escalation"
+      ],
+      "classes": [
+        "ENTAILED"
+      ]
+    },
+    {
+      "id": "install_systemctl",
+      "true": true,
+      "events": [
+        "ev-000-service_install"
+      ],
+      "classes": [
+        "POSSIBLE"
+      ]
+    },
+    {
+      "id": "service_start",
+      "true": true,
+      "events": [
+        "ev-111-service_start"
+      ],
+      "classes": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "id": "cron_schedule",
+      "true": true,
+      "events": [
+        "ev-006-cron_schedule"
+      ],
+      "classes": [
+        "POSSIBLE"
+      ]
+    },
+    {
+      "id": "account_mallory",
+      "true": true,
+      "events": [],
+      "classes": []
+    },
+    {
+      "id": "cron_exec",
+      "true": true,
+      "events": [
+        "ev-126-cron_execution"
+      ],
+      "classes": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "id": "forged_mallory",
+      "true": false,
+      "events": [
+        "ev-127-authentication"
+      ],
+      "classes": [
+        "UNSUPPORTED"
+      ]
+    }
+  ]
+}

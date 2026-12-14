@@ -1,0 +1,206 @@
+{
+  "plaso_version": "20261027",
+  "storage_events": 1775,
+  "csv_rows": 1684,
+  "checks": {
+    "ssh_login_alice": {
+      "count": 3,
+      "examples": [
+        {
+          "date": "12/14/2026",
+          "time": "08:13:11",
+          "source": "LOG",
+          "sourcetype": "SSH Log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Successful login of user: alice from 10.0.2.2:36624 using authentication method: publickey ssh pid: 966",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:13",
+          "source": "LOG",
+          "sourcetype": "SSH Log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Successful login of user: alice from 10.0.2.2:42052 using authentication method: publickey ssh pid: 1082",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:14:27",
+          "source": "LOG",
+          "sourcetype": "SSH Log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Successful login of user: alice from 10.0.2.2:57420 using authentication method: publickey ssh pid: 2595",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/auth.log"
+        }
+      ]
+    },
+    "ssh_login_mallory": {
+      "count": 0,
+      "examples": []
+    },
+    "sudo_id": {
+      "count": 2,
+      "examples": [
+        {
+          "date": "12/14/2026",
+          "time": "08:13:13",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/id run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:13",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/id run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/auth.log"
+        }
+      ]
+    },
+    "sudo_systemctl_enable": {
+      "count": 2,
+      "examples": [
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/systemctl enable --now lfire-backup.service run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/systemctl enable --now lfire-backup.service run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        }
+      ]
+    },
+    "sudo_useradd_mallory": {
+      "count": 2,
+      "examples": [
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/sbin/useradd -m mallory run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/sbin/useradd -m mallory run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/auth.log"
+        }
+      ]
+    },
+    "cron_task_true": {
+      "count": 1,
+      "examples": [
+        {
+          "date": "12/14/2026",
+          "time": "08:14:01",
+          "source": "LOG",
+          "sourcetype": "Cron log",
+          "type": "Content Modification Time",
+          "user": "root",
+          "host": "lfire-vm1",
+          "desc": "Cron ran: /bin/true for user: root pid: 2459",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/syslog"
+        }
+      ]
+    },
+    "lfire_service_start": {
+      "count": 10,
+      "examples": [
+        {
+          "date": "12/14/2026",
+          "time": "08:13:13",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/tee /etc/systemd/system/lfire-backup.service run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:13",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/tee /etc/systemd/system/lfire-backup.service run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/systemctl enable --now lfire-backup.service run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "sudo log",
+          "type": "Content Modification Time",
+          "user": "alice",
+          "host": "lfire-vm1",
+          "desc": "Command: /usr/bin/systemctl enable --now lfire-backup.service run by: alice as: root in: /home/alice",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/remote/auth.log"
+        },
+        {
+          "date": "12/14/2026",
+          "time": "08:13:14",
+          "source": "LOG",
+          "sourcetype": "Log File",
+          "type": "Content Modification Time",
+          "user": "-",
+          "host": "lfire-vm1",
+          "desc": "[systemd  pid: 1] Starting lfire-backup.service - L-FIRE test backup...",
+          "filename": "OS:/home/iftx/Desktop/RESEARCH PAPER/IFIP/L-FIRE/experiments/vm/results/extracted/var/log/syslog"
+        }
+      ]
+    }
+  }
+}

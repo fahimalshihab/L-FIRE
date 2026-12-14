@@ -1,0 +1,104 @@
+{
+  "case_id": "scenario5_conflicting_evidence",
+  "description": "Two independently anchored collectors record the same alice authentication at incompatible times (09:00:01 and 09:00:30).",
+  "profile": "A2",
+  "observations": [
+    {
+      "observation_id": "oA",
+      "case_id": "case",
+      "source_type": "auth_log",
+      "provenance": {
+        "evidence_source": "anchor-oA:auth.log",
+        "artifact_path": "/var/log/auth.log",
+        "byte_offset": null,
+        "line_number": 1,
+        "source_hash": "hash-oA",
+        "collection_method": "remote-forwarded",
+        "parser_name": "authlog",
+        "parser_version": "0.0.0",
+        "acquisition_id": null,
+        "notes": []
+      },
+      "raw": "Accepted publickey for alice [oA]",
+      "normalized": {
+        "hint_event_type": "authentication",
+        "user": "alice"
+      },
+      "timestamp": {
+        "lower_ns": 1797238801000000000,
+        "upper_ns": 1797238802000000000,
+        "clock_domain": "utc",
+        "estimated_skew_ns": 0
+      },
+      "integrity_anchor": "external_remote",
+      "integrity_status": "unknown",
+      "user": "alice",
+      "host": null,
+      "process": null,
+      "message": null,
+      "authentic_hint": null
+    },
+    {
+      "observation_id": "oB",
+      "case_id": "case",
+      "source_type": "auth_log",
+      "provenance": {
+        "evidence_source": "anchor-oB:auth.log",
+        "artifact_path": "/var/log/auth.log",
+        "byte_offset": null,
+        "line_number": 1,
+        "source_hash": "hash-oB",
+        "collection_method": "remote-forwarded",
+        "parser_name": "authlog",
+        "parser_version": "0.0.0",
+        "acquisition_id": null,
+        "notes": []
+      },
+      "raw": "Accepted publickey for alice [oB]",
+      "normalized": {
+        "hint_event_type": "authentication",
+        "user": "alice"
+      },
+      "timestamp": {
+        "lower_ns": 1797238830000000000,
+        "upper_ns": 1797238831000000000,
+        "clock_domain": "utc",
+        "estimated_skew_ns": 0
+      },
+      "integrity_anchor": "external_remote",
+      "integrity_status": "unknown",
+      "user": "alice",
+      "host": null,
+      "process": null,
+      "message": null,
+      "authentic_hint": null
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e_auth",
+      "case_id": "case",
+      "event_type": "authentication",
+      "label": "authentication of alice",
+      "time": {
+        "lower_ns": null,
+        "upper_ns": null,
+        "clock_domain": "unknown",
+        "estimated_skew_ns": 0
+      },
+      "supporting_observations": [
+        "oA",
+        "oB"
+      ],
+      "requires": [],
+      "excluded": false,
+      "attributes": {
+        "user": "alice"
+      }
+    }
+  ],
+  "constraints": [],
+  "metadata": {
+    "scenario": "scenario5_conflicting_evidence"
+  }
+}

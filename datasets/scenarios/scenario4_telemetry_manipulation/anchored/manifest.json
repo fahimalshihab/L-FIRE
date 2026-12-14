@@ -1,0 +1,28 @@
+{
+  "case_id": "scenario4_telemetry_manipulation-anchored",
+  "assume_year": 2026,
+  "profile": "A2",
+  "files": [
+    {
+      "path": "remote_syslog.log",
+      "parser": "authlog",
+      "artifact_path": "/var/log/remote/auth.log",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "auth.log",
+      "parser": "authlog",
+      "artifact_path": "/var/log/auth.log",
+      "integrity_anchor": "local_unanchored",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "audit.log",
+      "parser": "auditd",
+      "artifact_path": "/var/log/audit/audit.log",
+      "integrity_anchor": "local_unanchored",
+      "clock_domain": "utc"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "scenario3_persistence-anchored",
+  "assume_year": 2026,
+  "profile": "A2",
+  "files": [
+    {
+      "path": "auth.log",
+      "parser": "authlog",
+      "artifact_path": "/var/log/auth.log",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "audit.log",
+      "parser": "auditd",
+      "artifact_path": "/var/log/audit/audit.log",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "journal.txt",
+      "parser": "journald",
+      "artifact_path": "/var/log/journal/export.txt",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "syslog",
+      "parser": "cron-syslog",
+      "artifact_path": "/var/log/syslog",
+      "integrity_anchor": "external_remote",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "crontab",
+      "parser": "crontab",
+      "artifact_path": "/etc/crontab",
+      "integrity_anchor": "local_unanchored",
+      "clock_domain": "utc"
+    },
+    {
+      "path": "backup.service",
+      "parser": "systemd-unit",
+      "artifact_path": "/etc/systemd/system/backup.service",
+      "integrity_anchor": "local_unanchored",
+      "clock_domain": "utc"
+    }
+  ]
+}

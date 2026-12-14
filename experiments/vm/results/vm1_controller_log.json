@@ -1,0 +1,38 @@
+[
+  {
+    "action": "failed_auth_bob",
+    "host_time_utc": "2026-12-14T08:13:13.046046+00:00",
+    "offset_s": 16.815,
+    "command": "ssh with wrong key as bob (expected failure)"
+  },
+  {
+    "action": "alice_session",
+    "host_time_utc": "2026-12-14T08:13:13.144047+00:00",
+    "offset_s": 16.913,
+    "command": "ssh alice bash: sudo id; install+start systemd unit; cron.d; useradd mallory; snapshot auth.log"
+  },
+  {
+    "action": "wait_for_cron",
+    "host_time_utc": "2026-12-14T08:13:15.981566+00:00",
+    "offset_s": 19.751,
+    "command": "sleep 70s for cron execution"
+  },
+  {
+    "action": "remote_snapshot_collected",
+    "host_time_utc": "2026-12-14T08:14:26.757195+00:00",
+    "offset_s": 90.526,
+    "command": "scp/cat /tmp/remote_auth_snapshot.log to controller"
+  },
+  {
+    "action": "tamper_auth_log",
+    "host_time_utc": "2026-12-14T08:14:26.757809+00:00",
+    "offset_s": 90.527,
+    "command": "delete alice Accepted lines; append forged mallory line"
+  },
+  {
+    "action": "shutdown",
+    "host_time_utc": "2026-12-14T08:14:26.999345+00:00",
+    "offset_s": 90.769,
+    "command": "sudo poweroff"
+  }
+]

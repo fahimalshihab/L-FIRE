@@ -1,0 +1,37 @@
+{
+  "scenario": "scenario4_telemetry_manipulation",
+  "description": "The host's auth.log was rewritten: the real alice login was removed and a forged mallory login injected. A forwarded copy of the original authentication records survives off-host.",
+  "expected_contradiction": false,
+  "events": [
+    {
+      "id": "auth_alice",
+      "type": "authentication",
+      "user": "alice",
+      "command_contains": null,
+      "true": true,
+      "offset": 1
+    },
+    {
+      "id": "priv_alice",
+      "type": "privilege_escalation",
+      "user": null,
+      "command_contains": null,
+      "true": true,
+      "offset": 11
+    },
+    {
+      "id": "forged_mallory",
+      "type": "authentication",
+      "user": "mallory",
+      "command_contains": null,
+      "true": false,
+      "offset": 5
+    }
+  ],
+  "orderings": [
+    {
+      "before": "auth_alice",
+      "after": "priv_alice"
+    }
+  ]
+}

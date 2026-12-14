@@ -1,0 +1,16 @@
+{
+  "scenario": "scenario5_conflicting_evidence",
+  "description": "Two integrity-anchored sensors disagree on the time of the same authentication event; no timeline can satisfy both.",
+  "expected_contradiction": true,
+  "events": [
+    {
+      "id": "auth_alice",
+      "type": "authentication",
+      "user": "alice",
+      "command_contains": null,
+      "true": true,
+      "offset": 1
+    }
+  ],
+  "orderings": []
+}

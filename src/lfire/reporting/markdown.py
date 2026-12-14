@@ -1,0 +1,122 @@
+"""Human-readable Markdown reporting with full evidence traceability."""
+from __future__ import annotations
+
+from collections import Counter
+
+from ..models import Case, RelClass, ReconstructionResult
+from ..parsers.timeutil import human_interval
+
+
+def _obs_index(case: Case):
+    return case.observation_index()
+
+
+def _constraint_index(case: Case):
+    return {c.constraint_id: c for c in case.constraints}
+
+
+def _event_index(case: Case):
+    return case.event_index()
+
+
+def _trace_observations(case: Case, obs_ids: list[str]) -> list[str]:
+    idx = _obs_index(case)
+    out = []
+    for oid in obs_ids:
+        o = idx.get(oid)
+        if not o:
+            continue
+        loc = f"{o.provenance.artifact_path}:{o.provenance.line_number or '?'}"
+        out.append(f"{oid} ({o.source_type.value} @ {loc})")
+    return out
+
+
+def render_markdown(case: Case, result: ReconstructionResult) -> str:
+    lines: list[str] = []
+    add = lines.append
+    add(f"# L-FIRE Forensic Reconstruction Report: `{case.case_id}`\n")
+    add(f"**Assumed attacker capability profile:** `{result.profile.value}`  ")
+    add(f"**Trusted constraint set satisfiable:** `{result.base_consistent}`  ")
+    add(f"**Propositions evaluated:** {len(result.propositions)}  ")
+    add(f"**Solve time (s):** {result.solver_statistics.get('elapsed_seconds', 0):.4f}\n")
+
+    if not result.base_consistent:
+        add("> **WARNING.** The trusted (mandatory) evidence is internally "
+            "inconsistent. L-FIRE does not manufacture a timeline; the conflicting "
+            "constraints are reported below.\n")
+
+    add("## 1. Capability-aware evidence assessment\n")
+    add("| Observation | Source | Integrity anchor | Trust class | Reason |")
+    add("|---|---|---|---|---|")
+    for a in result.assessments:
+        add(f"| `{a.observation_id}` | {a.source_type} | {a.integrity_anchor} | "
+            f"**{a.trust_class}** | {a.reason} |")
+    add("")
+
+    source_counts = Counter(o.source_type.value for o in case.observations)
+    trust_counts = Counter(a.trust_class for a in result.assessments)
+    add("**Source coverage:** " + ", ".join(f"{k}={v}" for k, v in sorted(source_counts.items())))
+    add("")
+    add("**Trust split:** " + ", ".join(f"{k}={v}" for k, v in sorted(trust_counts.items())))
+    add("")
+
+    add("## 2. Contradictions and anomalies\n")
+    if not result.contradictions and not result.optional_conflicts:
+        add("No contradictions were detected among the trusted constraints.\n")
+    for c in result.contradictions:
+        add(f"- **Trusted conflict `{c.contradiction_id}`:** {c.description}")
+        if c.unsat_core:
+            add(f"  - Unsatisfiable core (sufficient, minimal={c.core_is_minimal}): "
+                f"`{', '.join(c.unsat_core)}`")
+        trace = _trace_observations(case, c.observation_ids)
+        if trace:
+            add(f"  - Evidence: {'; '.join(trace)}")
+    for c in result.optional_conflicts:
+        add(f"- **Manipulation-consistent anomaly `{c.contradiction_id}`:** {c.description}")
+        if c.authenticity_groups:
+            add(f"  - Authenticity groups: `{', '.join(c.authenticity_groups)}`")
+        if c.unsat_core:
+            add(f"  - Unsatisfiable optional core (sufficient, minimal={c.core_is_minimal}): "
+                f"`{', '.join(c.unsat_core)}`")
+    add("")
+
+    groups = {
+        RelClass.ENTAILED: "3. Entailed conclusions (hold in every trusted reconstruction)",
+        RelClass.CONTRADICTED: "4. Contradicted propositions (affirmatively excluded)",
+        RelClass.POSSIBLE: "5. Possible but not defensibly entailed",
+        RelClass.UNSUPPORTED: "6. Unsupported (no surviving admissible support)",
+        RelClass.UNRESOLVED: "7. Unresolved",
+    }
+    for cls, title in groups.items():
+        props = [p for p in result.propositions if p.classification == cls]
+        add(f"## {title}\n")
+        if not props:
+            add("_None._\n")
+            continue
+        add("| Proposition | Detail | Supporting evidence |")
+        add("|---|---|---|")
+        for p in props:
+            support = _trace_observations(case, p.supporting)
+            add(f"| `{p.proposition}` | {p.detail} | {'; '.join(support) if support else '-'} |")
+        add("")
+
+    add("## 8. Evidence traceability index\n")
+    add("| Observation | Source | Artifact | Interval (UTC) | Raw SHA-256 (prefix) |")
+    add("|---|---|---|---|---|")
+    for o in case.observations:
+        add(f"| `{o.observation_id}` | {o.source_type.value} | "
+            f"`{o.provenance.artifact_path}:{o.provenance.line_number or '?'}` | "
+            f"{human_interval(o.timestamp)} | `{(o.provenance.source_hash or '')[:16]}` |")
+    add("")
+
+    if result.notes:
+        add("## 9. Parser / modelling notes\n")
+        for n in result.notes:
+            add(f"- {n}")
+        add("")
+
+    add("---")
+    add("_Generated by L-FIRE. Conclusions are classified against the trusted "
+        "constraint set under the declared capability profile. `POSSIBLE`, "
+        "`UNSUPPORTED`, and `UNRESOLVED` are abstentions, not findings._")
+    return "\n".join(lines)

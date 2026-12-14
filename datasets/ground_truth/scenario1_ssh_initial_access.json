@@ -1,0 +1,16 @@
+{
+  "scenario": "scenario1_ssh_initial_access",
+  "description": "Successful SSH public-key authentication for alice.",
+  "expected_contradiction": false,
+  "events": [
+    {
+      "id": "auth_alice",
+      "type": "authentication",
+      "user": "alice",
+      "command_contains": null,
+      "true": true,
+      "offset": 1
+    }
+  ],
+  "orderings": []
+}

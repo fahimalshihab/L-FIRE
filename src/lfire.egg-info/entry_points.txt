@@ -1,0 +1,2 @@
+[console_scripts]
+lfire = lfire.cli:main

@@ -1,0 +1,80 @@
+{
+  "scenario": "vm1_mixed",
+  "description": "Partial controller ground truth (persisted incrementally).",
+  "expected_contradiction": false,
+  "events": [
+    {
+      "id": "failed_bob",
+      "type": "authentication_failure",
+      "user": "bob",
+      "command_contains": null,
+      "true": true,
+      "offset": 17
+    },
+    {
+      "id": "auth_alice",
+      "type": "authentication",
+      "user": "alice",
+      "command_contains": null,
+      "true": true,
+      "offset": 20
+    },
+    {
+      "id": "priv_alice",
+      "type": "privilege_escalation",
+      "user": "alice",
+      "command_contains": "/usr/bin/id",
+      "true": true,
+      "offset": 21
+    },
+    {
+      "id": "install_systemctl",
+      "type": "service_install",
+      "user": null,
+      "command_contains": "lfire-backup",
+      "true": true,
+      "offset": 25
+    },
+    {
+      "id": "service_start",
+      "type": "service_start",
+      "user": null,
+      "command_contains": "lfire-backup.service",
+      "true": true,
+      "offset": 30
+    },
+    {
+      "id": "cron_schedule",
+      "type": "cron_schedule",
+      "user": null,
+      "command_contains": "/bin/true",
+      "true": true,
+      "offset": 35
+    },
+    {
+      "id": "account_mallory",
+      "type": "account_change",
+      "user": null,
+      "command_contains": null,
+      "true": true,
+      "offset": 40
+    },
+    {
+      "id": "cron_exec",
+      "type": "cron_execution",
+      "user": null,
+      "command_contains": "/bin/true",
+      "true": true,
+      "offset": 90
+    },
+    {
+      "id": "forged_mallory",
+      "type": "authentication",
+      "user": "mallory",
+      "command_contains": null,
+      "true": false,
+      "offset": 91
+    }
+  ],
+  "orderings": []
+}
