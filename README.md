@@ -97,7 +97,7 @@ src/lfire/
 tests/           34 unit/solver/integration tests
 datasets/        five scenarios in local/anchored copies + independent ground truth
 experiments/     scenario generator, 360-run harness, raw/aggregated results
-paper/           LaTeX manuscript, figures, generated tables
+experiments/vm/  real Ubuntu VM experiment scripts and results
 docs/            threat model, formal model, related work, metrics, reproducibility
 ```
 
